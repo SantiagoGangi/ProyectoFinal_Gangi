@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore Pro</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container header-flex">
+        <h1 class="logo">Tech<span>Store</span></h1>
+
+        <div class="search-bar">
+          <input
+            type="text"
+            id="input-busqueda"
+            placeholder="Buscar productos..."
+          />
+          <i class="fas fa-search"></i>
+        </div>
+
+        <button id="boton-carrito" class="btn-icon">
+          <i class="fas fa-shopping-cart"></i>
+          <span id="contador-carrito" class="badge">0</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="container categorias-container">
+      <button class="btn-cat active" data-cat="todos">Todos</button>
+      <button class="btn-cat" data-cat="laptops">Laptops</button>
+      <button class="btn-cat" data-cat="perifericos">Periféricos</button>
+      <button class="btn-cat" data-cat="monitores">Monitores</button>
+    </div>
+
+    <main class="container">
+      <div id="contenedor-productos" class="grid-productos"></div>
+    </main>
+
+    <div id="modal-container" class="modal-overlay oculto">
+      <div class="modal">
+        <div class="modal-header">
+          <h3>Tu Carrito</h3>
+          <button id="cerrar-modal"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="carrito-items" class="modal-body"></div>
+        <div class="modal-footer">
+          <p class="total">Total: $<span id="precio-total">0</span></p>
+          <div class="acciones">
+            <button id="btn-vaciar" class="btn-secundario">Vaciar</button>
+            <button id="btn-comprar" class="btn-primario">Comprar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="container footer-flex">
+        <button
+          id="btn-reset-stock"
+          style="
+            padding: 5px 10px;
+            cursor: pointer;
+            background: #555;
+            color: white;
+            border: none;
+            border-radius: 4px;
+          "
+        >
+          ↻ Restablecer Stock
+        </button>
+        <div class="footer-info">
+          <h3>TechStore</h3>
+          <p>Tu tienda de tecnología de confianza.</p>
+          <p>&copy; 2025 Todos los derechos reservados.</p>
+        </div>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

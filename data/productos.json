@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nombre": "Laptop Gamer X1",
+        "categoria": "laptops",
+        "precio": 1200,
+        "stock": 5,
+        "imagen": "./assets/img/laptop.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Teclado Mecánico RGB",
+        "categoria": "perifericos",
+        "precio": 150,
+        "stock": 10,
+        "imagen": "./assets/img/teclado.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Mouse Inalámbrico",
+        "categoria": "perifericos",
+        "precio": 80,
+        "stock": 8,
+        "imagen": "./assets/img/mouse.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Monitor Curvo 27in",
+        "categoria": "monitores",
+        "precio": 350,
+        "stock": 3,
+        "imagen": "./assets/img/monitor.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Auriculares 7.1 Surround",
+        "categoria": "perifericos",
+        "precio": 110,
+        "stock": 15,
+        "imagen": "./assets/img/auris.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Silla Ergonómica",
+        "categoria": "perifericos",
+        "precio": 250,
+        "stock": 2,
+        "imagen": "./assets/img/silla.jpg"
+    }
+]
